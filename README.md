@@ -25,10 +25,10 @@ Authoriser mysql sur le réseau
 ![alt text](srv-db/captures/authorize_mysql_sur_le_réseau2.png)
 
 Sur srv-app  Recompiler et redéployer
-![alt text](srv-db/captures/sur_srv-app—recompiler_et_redeployer.png)
+![alt text](srv-db/captures/recompiler_et_redeployer.png)
 
 Tester la connexion entre les deux VMs
-![alt text](srv-db/captures/tester_la_connexion_entre_les_deux_vms.png)
+![alt text](srv-db/captures/tester_la_connexion.png)
 
 Lancer les tests
 ![alt text](srv-db/captures/test.png)
