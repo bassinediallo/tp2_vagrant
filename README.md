@@ -30,5 +30,6 @@ Sur srv-app  Recompiler et redéployer
 Tester la connexion entre les deux VMs
 ![alt text](srv-db/captures/tester_la_connexion.png)
 
+
 Lancer les tests
 ![alt text](srv-db/captures/test.png)
